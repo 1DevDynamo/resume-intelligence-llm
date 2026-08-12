@@ -1,0 +1,1139 @@
+[
+  {
+    "expected": {
+      "name": "Amir Haddad",
+      "email": "amir.haddad.data@gmail.com",
+      "phone": "+971 50 555 0117",
+      "location": "Dubai, UAE",
+      "links": {
+        "linkedin": null,
+        "github": "github.com/amirhaddad",
+        "portfolio": null
+      },
+      "current_title": "Data Engineer",
+      "skills": [
+        "Python",
+        "SQL",
+        "dbt",
+        "Snowflake",
+        "Airflow",
+        "Kafka",
+        "Spark"
+      ],
+      "experience": [
+        {
+          "company": "Dunes Analytics",
+          "title": "Data Engineer",
+          "start_date": "2022",
+          "end_date": "present",
+          "description": "Build and maintain the company's core data warehouse models in dbt and Snowflake."
+        },
+        {
+          "company": "Self-employed",
+          "title": "Freelance Data Consultant",
+          "start_date": "2021",
+          "end_date": "present",
+          "description": "Advise early-stage startups on analytics stack setup and pipeline design."
+        }
+      ],
+      "education": [
+        {
+          "institution": "American University of Sharjah",
+          "degree": "BSc in Computer Engineering",
+          "field": null,
+          "start_date": "2015",
+          "end_date": "2019"
+        }
+      ],
+      "certifications": [],
+      "languages": [
+        "Arabic",
+        "English",
+        "French"
+      ]
+    },
+    "raw_response": "{\n  \"name\": \"Amir Haddad\",\n  \"title\": \"Data Engineer\",\n  \"location\": \"Dubai, UAE\",\n  \"email\": \"amir.haddad.data@gmail.com\",\n  \"phone\": \"+971 50 555 0117\",\n  \"github\": \"github.com/amirhaddad\",\n  \"skills\": [\n    \"Python\",\n    \"SQL\",\n    \"dbt\",\n    \"Snowflake\",\n    \"Airflow\",\n    \"Kafka\",\n    \"Spark\"\n  ],\n  \"experience\": {\n    \"role\": \"Data Engineer\",\n    \"company\": \"Dunes Analytics\",\n    \"period\": \"2022 - Present\"\n  },\n  \"experience\": {\n    \"role\": \"Freelance Data Consultant\",\n    \"company\": \"Self-employed\",\n    \"period\": \"2021 - Present\"\n  },\n  \"education\": {\n    \"institution\": \"American University of Sharjah\",\n    \"degree\": \"BSc in Computer Engineering\",\n    \"period\": \"2015 - 2019\"\n  },\n  \"languages\": [\n    \"Arabic\",\n    \"English\",\n    \"French\"\n  ]\n}",
+    "parsed": {
+      "name": "Amir Haddad",
+      "title": "Data Engineer",
+      "location": "Dubai, UAE",
+      "email": "amir.haddad.data@gmail.com",
+      "phone": "+971 50 555 0117",
+      "github": "github.com/amirhaddad",
+      "skills": [
+        "Python",
+        "SQL",
+        "dbt",
+        "Snowflake",
+        "Airflow",
+        "Kafka",
+        "Spark"
+      ],
+      "experience": {
+        "role": "Freelance Data Consultant",
+        "company": "Self-employed",
+        "period": "2021 - Present"
+      },
+      "education": {
+        "institution": "American University of Sharjah",
+        "degree": "BSc in Computer Engineering",
+        "period": "2015 - 2019"
+      },
+      "languages": [
+        "Arabic",
+        "English",
+        "French"
+      ]
+    },
+    "error": null
+  },
+  {
+    "expected": {
+      "name": "Yuki Tanaka",
+      "email": "yuki.tanaka.dev@gmail.com",
+      "phone": "+81 3 5550 0157",
+      "location": "Tokyo, Japan",
+      "links": {
+        "linkedin": "linkedin.com/in/yukitanaka",
+        "github": "github.com/yukitanaka",
+        "portfolio": null
+      },
+      "current_title": "Senior Backend Engineer",
+      "skills": [
+        "Java",
+        "Kotlin",
+        "Spring Boot",
+        "Kafka",
+        "MySQL",
+        "AWS"
+      ],
+      "experience": [
+        {
+          "company": "Sakura Commerce",
+          "title": "Senior Backend Engineer",
+          "start_date": "2021",
+          "end_date": "present",
+          "description": "redesigned the payment settlement service to process transactions with near-zero downtime"
+        },
+        {
+          "company": "Momiji Systems",
+          "title": "Backend Engineer",
+          "start_date": "2018",
+          "end_date": "2021",
+          "description": "built the order-management microservices"
+        },
+        {
+          "company": "Hinode Tech",
+          "title": "Software Engineer",
+          "start_date": "2016",
+          "end_date": "2018",
+          "description": "contributing to an internal logistics platform"
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of Tokyo",
+          "degree": "BEng in Information Science",
+          "field": null,
+          "start_date": "2012",
+          "end_date": "2016"
+        }
+      ],
+      "certifications": [
+        "AWS Certified Solutions Architect - Professional"
+      ],
+      "languages": [
+        "Japanese",
+        "English"
+      ]
+    },
+    "raw_response": "{\n  \"name\": \"Yuki Tanaka\",\n  \"title\": \"Senior Backend Engineer\",\n  \"location\": \"Tokyo, Japan\",\n  \"email\": \"yuki.tanaka.dev@gmail.com\",\n  \"phone\": \"+81 3 5550 0157\",\n  \"linkedin\": \"linkedin.com/in/yukitanaka\",\n  \"github\": \"github.com/yukitanaka\",\n  \"experience\": [\n    {\n      \"company\": \"Sakura Commerce\",\n      \"position\": \"Senior Backend Engineer\",\n      \"duration\": \"2021\u2013present\",\n      \"description\": \"Redesigned the payment settlement service to process transactions with near-zero downtime.\"\n    },\n    {\n      \"company\": \"Momiji Systems\",\n      \"position\": \"Backend Engineer\",\n      \"duration\": \"2018\u20132021\",\n      \"description\": \"Built the order-management microservices.\"\n    },\n    {\n      \"company\": \"Hinode Tech\",\n      \"position\": \"Software Engineer\",\n      \"duration\": \"2016\u20132018\",\n      \"description\": \"Contributed to an internal logistics platform.\"\n    }\n  ],\n  \"education\": {\n    \"degree\": \"BEng in Information Science\",\n    \"institution\": \"University of Tokyo\",\n    \"date\": \"2012\u20132016\"\n  },\n  \"certifications\": [\n    {\n      \"certification\": \"AWS Certified Solutions Architect - Professional\",\n      \"date\": \"N/A\"\n    }\n  ],\n  \"languages\": [\n    \"Japanese\",\n    \"English\"\n  ],\n  \"skills\": [\n    \"Java\",\n    \"Kotlin\",\n    \"Spring Boot\",\n    \"Kafka\",\n    \"MySQL\",\n    \"AWS\",\n    \"Microservices\"\n  ]\n}",
+    "parsed": {
+      "name": "Yuki Tanaka",
+      "title": "Senior Backend Engineer",
+      "location": "Tokyo, Japan",
+      "email": "yuki.tanaka.dev@gmail.com",
+      "phone": "+81 3 5550 0157",
+      "linkedin": "linkedin.com/in/yukitanaka",
+      "github": "github.com/yukitanaka",
+      "experience": [
+        {
+          "company": "Sakura Commerce",
+          "position": "Senior Backend Engineer",
+          "duration": "2021\u2013present",
+          "description": "Redesigned the payment settlement service to process transactions with near-zero downtime."
+        },
+        {
+          "company": "Momiji Systems",
+          "position": "Backend Engineer",
+          "duration": "2018\u20132021",
+          "description": "Built the order-management microservices."
+        },
+        {
+          "company": "Hinode Tech",
+          "position": "Software Engineer",
+          "duration": "2016\u20132018",
+          "description": "Contributed to an internal logistics platform."
+        }
+      ],
+      "education": {
+        "degree": "BEng in Information Science",
+        "institution": "University of Tokyo",
+        "date": "2012\u20132016"
+      },
+      "certifications": [
+        {
+          "certification": "AWS Certified Solutions Architect - Professional",
+          "date": "N/A"
+        }
+      ],
+      "languages": [
+        "Japanese",
+        "English"
+      ],
+      "skills": [
+        "Java",
+        "Kotlin",
+        "Spring Boot",
+        "Kafka",
+        "MySQL",
+        "AWS",
+        "Microservices"
+      ]
+    },
+    "error": null
+  },
+  {
+    "expected": {
+      "name": "Sarah Lindqvist",
+      "email": "sarah.lindqvist.dev@gmail.com",
+      "phone": "+46 8 555 0175",
+      "location": "Stockholm, Sweden",
+      "links": {
+        "linkedin": "linkedin.com/in/sarahlindqvist",
+        "github": "github.com/slindqvist",
+        "portfolio": null
+      },
+      "current_title": "Staff Frontend Engineer",
+      "skills": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "GraphQL",
+        "Webpack"
+      ],
+      "experience": [
+        {
+          "company": "Fjord Interactive",
+          "title": "Staff Frontend Engineer",
+          "start_date": "2021",
+          "end_date": "present",
+          "description": "leads the design-system team and drives the company's Core Web Vitals initiative"
+        },
+        {
+          "company": "Glacier Games",
+          "title": "Senior Frontend Engineer",
+          "start_date": "2017",
+          "end_date": "2021",
+          "description": "rebuilding the storefront as a server-rendered React app"
+        },
+        {
+          "company": "Tundra Media",
+          "title": "Frontend Developer",
+          "start_date": "2015",
+          "end_date": "2017",
+          "description": "shipping the first responsive version of the news site"
+        }
+      ],
+      "education": [
+        {
+          "institution": "KTH Royal Institute of Technology",
+          "degree": "MSc in Interaction Design",
+          "field": null,
+          "start_date": "2013",
+          "end_date": "2015"
+        }
+      ],
+      "certifications": [],
+      "languages": [
+        "Swedish",
+        "English"
+      ]
+    },
+    "raw_response": "{\n  \"name\": \"Sarah Lindqvist\",\n  \"title\": \"Staff Frontend Engineer\",\n  \"location\": \"Stockholm, Sweden\",\n  \"email\": \"sarah.lindqvist.dev@gmail.com\",\n  \"phone\": \"+46 8 555 0175\",\n  \"linkedin\": \"linkedin.com/in/sarahlindqvist\",\n  \"github\": \"github.com/slindqvist\",\n  \"education\": [\n    {\n      \"institution\": \"KTH Royal Institute of Technology\",\n      \"degree\": \"MSc in Interaction Design\",\n      \"date\": \"2013-2015\"\n    }\n  ],\n  \"skills\": [\n    \"TypeScript\",\n    \"React\",\n    \"Next.js\",\n    \"GraphQL\",\n    \"Webpack\",\n    \"Web Performance\",\n    \"Accessibility\"\n  ],\n  \"experience\": [\n    {\n      \"company\": \"Fjord Interactive\",\n      \"title\": \"Staff Frontend Engineer\",\n      \"date\": \"Since 2021\",\n      \"description\": \"Lead the design-system team and drive the company's Core Web Vitals initiative.\"\n    },\n    {\n      \"company\": \"Glacier Games\",\n      \"title\": \"Senior Frontend Engineer\",\n      \"date\": \"2017-2021\",\n      \"description\": \"Rebuilding the storefront as a server-rendered React app.\"\n    },\n    {\n      \"company\": \"Tundra Media\",\n      \"title\": \"Frontend Developer\",\n      \"date\": \"2015-2017\",\n      \"description\": \"Shipping the first responsive version of the news site.\"\n    }\n  ],\n  \"languages\": [\n    \"English\",\n    \"Swedish\"\n  ]\n}",
+    "parsed": {
+      "name": "Sarah Lindqvist",
+      "title": "Staff Frontend Engineer",
+      "location": "Stockholm, Sweden",
+      "email": "sarah.lindqvist.dev@gmail.com",
+      "phone": "+46 8 555 0175",
+      "linkedin": "linkedin.com/in/sarahlindqvist",
+      "github": "github.com/slindqvist",
+      "education": [
+        {
+          "institution": "KTH Royal Institute of Technology",
+          "degree": "MSc in Interaction Design",
+          "date": "2013-2015"
+        }
+      ],
+      "skills": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "GraphQL",
+        "Webpack",
+        "Web Performance",
+        "Accessibility"
+      ],
+      "experience": [
+        {
+          "company": "Fjord Interactive",
+          "title": "Staff Frontend Engineer",
+          "date": "Since 2021",
+          "description": "Lead the design-system team and drive the company's Core Web Vitals initiative."
+        },
+        {
+          "company": "Glacier Games",
+          "title": "Senior Frontend Engineer",
+          "date": "2017-2021",
+          "description": "Rebuilding the storefront as a server-rendered React app."
+        },
+        {
+          "company": "Tundra Media",
+          "title": "Frontend Developer",
+          "date": "2015-2017",
+          "description": "Shipping the first responsive version of the news site."
+        }
+      ],
+      "languages": [
+        "English",
+        "Swedish"
+      ]
+    },
+    "error": null
+  },
+  {
+    "expected": {
+      "name": "Fatima Al-Sayed",
+      "email": "fatima.alsayed.hr@gmail.com",
+      "phone": "+962 6 555 0148",
+      "location": "Amman, Jordan",
+      "links": {
+        "linkedin": "linkedin.com/in/fatimaalsayed",
+        "github": null,
+        "portfolio": null
+      },
+      "current_title": "HR Business Partner",
+      "skills": [
+        "Recruiting",
+        "Onboarding",
+        "BambooHR",
+        "Employee relations",
+        "Conflict resolution"
+      ],
+      "experience": [
+        {
+          "company": "Cedar Group",
+          "title": "HR Business Partner",
+          "start_date": "2021",
+          "end_date": "present",
+          "description": "Partner with department heads on hiring plans and performance issues."
+        },
+        {
+          "company": "Cedar Group",
+          "title": "HR Coordinator",
+          "start_date": "2018",
+          "end_date": "2021",
+          "description": "Ran the full-cycle recruiting process and coordinated new-hire onboarding."
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of Jordan",
+          "degree": "BA in Human Resource Management",
+          "field": null,
+          "start_date": "2013",
+          "end_date": "2017"
+        }
+      ],
+      "certifications": [
+        "Professional in Human Resources (PHR)"
+      ],
+      "languages": [
+        "Arabic",
+        "English"
+      ]
+    },
+    "raw_response": "{\n  \"name\": \"Fatima Al-Sayed\",\n  \"skills\": [\n    \"HR Business Partner\",\n    \"Recruiting\",\n    \"Onboarding\"\n  ],\n  \"email\": \"fatima.alsayed.hr@gmail.com\",\n  \"location\": \"Amman, Jordan\",\n  \"phone\": \"+962 6 555 0148\",\n  \"education\": {\n    \"institution\": \"University of Jordan\",\n    \"degree\": \"BA in Human Resource Management\",\n    \"date\": \"2013 - 2017\"\n  },\n  \"certifications\": [\n    \"Professional in Human Resources (PHR)\"\n  ],\n  \"languages\": [\n    \"Arabic\",\n    \"English\"\n  ],\n  \"linkedin\": \"linkedin.com/in/fatimaalsayed\",\n  \"experience\": [\n    {\n      \"title\": \"HR Business Partner\",\n      \"company\": \"Cedar Group\",\n      \"date\": \"2021 - present\",\n      \"description\": \"Partner with department heads on hiring plans and performance issues.\"\n    },\n    {\n      \"title\": \"HR Coordinator\",\n      \"company\": \"Cedar Group\",\n      \"date\": \"2018 - 2021\",\n      \"description\": \"Ran the full-cycle recruiting process and coordinated new-hire onboarding.\"\n    }\n  ]\n}",
+    "parsed": {
+      "name": "Fatima Al-Sayed",
+      "skills": [
+        "HR Business Partner",
+        "Recruiting",
+        "Onboarding"
+      ],
+      "email": "fatima.alsayed.hr@gmail.com",
+      "location": "Amman, Jordan",
+      "phone": "+962 6 555 0148",
+      "education": {
+        "institution": "University of Jordan",
+        "degree": "BA in Human Resource Management",
+        "date": "2013 - 2017"
+      },
+      "certifications": [
+        "Professional in Human Resources (PHR)"
+      ],
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "linkedin": "linkedin.com/in/fatimaalsayed",
+      "experience": [
+        {
+          "title": "HR Business Partner",
+          "company": "Cedar Group",
+          "date": "2021 - present",
+          "description": "Partner with department heads on hiring plans and performance issues."
+        },
+        {
+          "title": "HR Coordinator",
+          "company": "Cedar Group",
+          "date": "2018 - 2021",
+          "description": "Ran the full-cycle recruiting process and coordinated new-hire onboarding."
+        }
+      ]
+    },
+    "error": null
+  },
+  {
+    "expected": {
+      "name": "James Sullivan",
+      "email": "james.sullivan.sales@gmail.com",
+      "phone": "(312) 555-0166",
+      "location": "Chicago, IL",
+      "links": {
+        "linkedin": "linkedin.com/in/jamessullivansales",
+        "github": null,
+        "portfolio": null
+      },
+      "current_title": "Account Executive",
+      "skills": [
+        "B2B sales",
+        "Salesforce",
+        "HubSpot",
+        "pipeline management",
+        "negotiation",
+        "cold outreach",
+        "forecasting"
+      ],
+      "experience": [
+        {
+          "company": "Redline SaaS",
+          "title": "Account Executive",
+          "start_date": "2021-04",
+          "end_date": "present",
+          "description": "Closed $1.8M in new annual recurring revenue and consistently exceeded quarterly quota."
+        },
+        {
+          "company": "Redline SaaS",
+          "title": "Sales Development Representative",
+          "start_date": "2019-02",
+          "end_date": "2021-03",
+          "description": "Booked qualified demos for the enterprise team and refined the outbound email playbook."
+        },
+        {
+          "company": "Marlow & Co",
+          "title": "Retail Sales Associate",
+          "start_date": "2017-06",
+          "end_date": "2019-01",
+          "description": "Handled high-volume customer transactions and led the store's loyalty program signups."
+        }
+      ],
+      "education": [
+        {
+          "institution": "DePaul University",
+          "degree": "BA in Communications",
+          "field": null,
+          "start_date": "2013",
+          "end_date": "2017"
+        }
+      ],
+      "certifications": [],
+      "languages": [
+        "English"
+      ]
+    },
+    "raw_response": "```json\n{\n  \"name\": \"James Sullivan\",\n  \"title\": \"Account Executive\",\n  \"location\": \"Chicago, IL\",\n  \"email\": \"james.sullivan.sales@gmail.com\",\n  \"phone\": \"312) 555-0166\",\n  \"linkedin\": \"linkedin.com/in/jamessullivansales\",\n  \"skills\": [\n    \"B2B sales\",\n    \"Salesforce\",\n    \"HubSpot\",\n    \"pipeline management\",\n    \"negotiation\",\n    \"cold outreach\",\n    \"forecasting\"\n  ],\n  \"professional_experience\": [\n    {\n      \"company\": \"Redline SaaS\",\n      \"position\": \"Account Executive\",\n      \"date\": \"2021-04 - present\",\n      \"summary\": \"Closed $1.8M in new annual recurring revenue and consistently exceeded quarterly quota.\"\n    },\n    {\n      \"company\": \"Redline SaaS\",\n      \"position\": \"Sales Development Representative\",\n      \"date\": \"2019-02 - 2021-03\",\n      \"summary\": \"Booked qualified demos for the enterprise team and refined the outbound email playbook.\"\n    },\n    {\n      \"company\": \"Marlow & Co\",\n      \"position\": \"Retail Sales Associate\",\n      \"date\": \"2017-06 - 2019-01\",\n      \"summary\": \"Handled high-volume customer transactions and led the store's loyalty program signups.\"\n    }\n  ],\n  \"education\": [\n    {\n      \"institution\": \"DePaul University\",\n      \"degree\": \"BA in Communications\",\n      \"date\": \"2013 - 2017\"\n    }\n  ],\n  \"languages\": [\n    \"English\"\n  ]\n}\n```",
+    "parsed": {
+      "name": "James Sullivan",
+      "title": "Account Executive",
+      "location": "Chicago, IL",
+      "email": "james.sullivan.sales@gmail.com",
+      "phone": "312) 555-0166",
+      "linkedin": "linkedin.com/in/jamessullivansales",
+      "skills": [
+        "B2B sales",
+        "Salesforce",
+        "HubSpot",
+        "pipeline management",
+        "negotiation",
+        "cold outreach",
+        "forecasting"
+      ],
+      "professional_experience": [
+        {
+          "company": "Redline SaaS",
+          "position": "Account Executive",
+          "date": "2021-04 - present",
+          "summary": "Closed $1.8M in new annual recurring revenue and consistently exceeded quarterly quota."
+        },
+        {
+          "company": "Redline SaaS",
+          "position": "Sales Development Representative",
+          "date": "2019-02 - 2021-03",
+          "summary": "Booked qualified demos for the enterprise team and refined the outbound email playbook."
+        },
+        {
+          "company": "Marlow & Co",
+          "position": "Retail Sales Associate",
+          "date": "2017-06 - 2019-01",
+          "summary": "Handled high-volume customer transactions and led the store's loyalty program signups."
+        }
+      ],
+      "education": [
+        {
+          "institution": "DePaul University",
+          "degree": "BA in Communications",
+          "date": "2013 - 2017"
+        }
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    "error": null
+  },
+  {
+    "expected": {
+      "name": "Helena Voss",
+      "email": "helena.voss.pm@gmail.com",
+      "phone": "+43 1 555 0183",
+      "location": "Vienna, Austria",
+      "links": {
+        "linkedin": "linkedin.com/in/helenvoss",
+        "github": null,
+        "portfolio": null
+      },
+      "current_title": "Senior Product Manager",
+      "skills": [
+        "Product strategy",
+        "roadmap planning",
+        "stakeholder management",
+        "user research",
+        "Agile/Scrum",
+        "Jira",
+        "Figma",
+        "SQL",
+        "data analysis",
+        "A/B testing",
+        "go-to-market"
+      ],
+      "experience": [
+        {
+          "company": "Alpenglow Software",
+          "title": "Senior Product Manager",
+          "start_date": "2020",
+          "end_date": "2024",
+          "description": "Led the integrations platform product, growing the number of live connectors from twelve to sixty-four over four years. Ran a quarterly discovery programme with enterprise customers that fed directly into the roadmap. Delivered a self-serve connector builder that reduced professional services engagement time by thirty percent. Collaborated with sales engineering on complex enterprise deals."
+        },
+        {
+          "company": "Bergkristall Tech",
+          "title": "Product Manager",
+          "start_date": "2017",
+          "end_date": "2020",
+          "description": "Owned the document-automation product from MVP through to general availability. Defined the pricing and packaging model with the CFO and commercial team. Worked with a distributed engineering team across Vienna and Krakow to hit delivery milestones consistently."
+        },
+        {
+          "company": "Bergkristall Tech",
+          "title": "Associate Product Manager",
+          "start_date": "2016",
+          "end_date": "2017",
+          "description": "Participated in a structured APM programme, rotating across the payments, compliance, and reporting product areas. Delivered a redesigned onboarding flow that improved day-thirty retention by eleven percent."
+        }
+      ],
+      "education": [
+        {
+          "institution": "Vienna University of Economics and Business",
+          "degree": "MSc in Information Systems and Management",
+          "field": null,
+          "start_date": "2014",
+          "end_date": "2016"
+        },
+        {
+          "institution": "University of Graz",
+          "degree": "BA in Business and Economics",
+          "field": null,
+          "start_date": "2010",
+          "end_date": "2014"
+        }
+      ],
+      "certifications": [
+        "Certified Scrum Product Owner (CSPO)"
+      ],
+      "languages": [
+        "German",
+        "English",
+        "French"
+      ]
+    },
+    "raw_response": "{\n  \"name\": \"Helena Voss\",\n  \"title\": \"Product Manager\",\n  \"location\": \"Vienna, Austria\",\n  \"email\": \"helena.voss.pm@gmail.com\",\n  \"phone\": \"+43 1 555 0183\",\n  \"linkedin\": \"linkedin.com/in/helenvoss\",\n  \"summary\": \"Product manager with eight years of experience in B2B SaaS, specialising in workflow automation and enterprise integrations. Strong track record of bringing complex technical products to market and growing adoption with mid-market customers.\",\n  \"core_skills\": [\n    \"Product strategy\",\n    \"roadmap planning\",\n    \"stakeholder management\",\n    \"user research\",\n    \"Agile/Scrum\",\n    \"Jira\",\n    \"Figma\",\n    \"SQL\",\n    \"data analysis\",\n    \"A/B testing\",\n    \"go-to-market\"\n  ],\n  \"professional_experience\": [\n    {\n      \"title\": \"Senior Product Manager\",\n      \"company\": \"Alpenglow Software\",\n      \"date_range\": \"2020 - 2024\",\n      \"responsibilities\": [\n        \"Led the integrations platform product, growing the number of live connectors from twelve to sixty-four over four years.\",\n        \"Ran a quarterly discovery programme with enterprise customers that fed directly into the roadmap.\",\n        \"Delivered a self-serve connector builder that reduced professional services engagement time by thirty percent.\",\n        \"Collaborated with sales engineering on complex enterprise deals.\"\n      ]\n    },\n    {\n      \"title\": \"Product Manager\",\n      \"company\": \"Bergkristall Tech\",\n      \"date_range\": \"2017 - 2020\",\n      \"responsibilities\": [\n        \"Owned the document-automation product from MVP through to general availability.\",\n        \"Defined the pricing and packaging model with the CFO and commercial team.\",\n        \"Worked with a distributed engineering team across Vienna and Krakow to hit delivery milestones consistently.\"\n      ]\n    },\n    {\n      \"title\": \"Associate Product Manager\",\n      \"company\": \"Bergkristall Tech\",\n      \"date_range\": \"2016 - 2017\",\n      \"responsibilities\": [\n        \"Participated in a structured APM programme, rotating across the payments, compliance, and reporting product areas.\",\n        \"Delivered a redesigned onboarding flow that improved day-thirty retention by eleven percent.\"\n      ]\n    }\n  ],\n  \"education\": [\n    {\n      \"institution\": \"Vienna University of Economics and Business\",\n      \"degree\": \"MSc in Information Systems and Management\",\n      \"date_range\": \"2014 - 2016\"\n    },\n    {\n      \"institution\": \"University of Graz\",\n      \"degree\": \"BA in Business and Economics\",\n      \"date_range\": \"2010 - 2014\"\n    }\n  ],\n  \"certifications\": [\n    {\n      \"title\": \"Certified Scrum Product Owner (CSPO)\"\n    }\n  ],\n  \"languages\": [\n    \"German\",\n    \"English\",\n    \"French\"\n  ]\n}",
+    "parsed": {
+      "name": "Helena Voss",
+      "title": "Product Manager",
+      "location": "Vienna, Austria",
+      "email": "helena.voss.pm@gmail.com",
+      "phone": "+43 1 555 0183",
+      "linkedin": "linkedin.com/in/helenvoss",
+      "summary": "Product manager with eight years of experience in B2B SaaS, specialising in workflow automation and enterprise integrations. Strong track record of bringing complex technical products to market and growing adoption with mid-market customers.",
+      "core_skills": [
+        "Product strategy",
+        "roadmap planning",
+        "stakeholder management",
+        "user research",
+        "Agile/Scrum",
+        "Jira",
+        "Figma",
+        "SQL",
+        "data analysis",
+        "A/B testing",
+        "go-to-market"
+      ],
+      "professional_experience": [
+        {
+          "title": "Senior Product Manager",
+          "company": "Alpenglow Software",
+          "date_range": "2020 - 2024",
+          "responsibilities": [
+            "Led the integrations platform product, growing the number of live connectors from twelve to sixty-four over four years.",
+            "Ran a quarterly discovery programme with enterprise customers that fed directly into the roadmap.",
+            "Delivered a self-serve connector builder that reduced professional services engagement time by thirty percent.",
+            "Collaborated with sales engineering on complex enterprise deals."
+          ]
+        },
+        {
+          "title": "Product Manager",
+          "company": "Bergkristall Tech",
+          "date_range": "2017 - 2020",
+          "responsibilities": [
+            "Owned the document-automation product from MVP through to general availability.",
+            "Defined the pricing and packaging model with the CFO and commercial team.",
+            "Worked with a distributed engineering team across Vienna and Krakow to hit delivery milestones consistently."
+          ]
+        },
+        {
+          "title": "Associate Product Manager",
+          "company": "Bergkristall Tech",
+          "date_range": "2016 - 2017",
+          "responsibilities": [
+            "Participated in a structured APM programme, rotating across the payments, compliance, and reporting product areas.",
+            "Delivered a redesigned onboarding flow that improved day-thirty retention by eleven percent."
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Vienna University of Economics and Business",
+          "degree": "MSc in Information Systems and Management",
+          "date_range": "2014 - 2016"
+        },
+        {
+          "institution": "University of Graz",
+          "degree": "BA in Business and Economics",
+          "date_range": "2010 - 2014"
+        }
+      ],
+      "certifications": [
+        {
+          "title": "Certified Scrum Product Owner (CSPO)"
+        }
+      ],
+      "languages": [
+        "German",
+        "English",
+        "French"
+      ]
+    },
+    "error": null
+  },
+  {
+    "expected": {
+      "name": "Emma Larsson",
+      "email": "emma.larsson.ux@gmail.com",
+      "phone": "+45 33 55 01 27",
+      "location": "Copenhagen, Denmark",
+      "links": {
+        "linkedin": "linkedin.com/in/emmalarsson",
+        "github": null,
+        "portfolio": "emmalarsson.design"
+      },
+      "current_title": "UX Designer",
+      "skills": [
+        "Figma",
+        "user research",
+        "usability testing",
+        "wireframing",
+        "healthcare UX",
+        "prototyping"
+      ],
+      "experience": [
+        {
+          "company": "Nordisk Health Tech",
+          "title": "UX Designer",
+          "start_date": "2022",
+          "end_date": "present",
+          "description": "Design patient onboarding flows for a digital health platform."
+        },
+        {
+          "company": "Rigshospitalet",
+          "title": "Registered Nurse",
+          "start_date": "2014",
+          "end_date": "2021",
+          "description": "Provided direct patient care in a busy cardiology ward."
+        }
+      ],
+      "education": [
+        {
+          "institution": "Designskolen Kolding",
+          "degree": "Graduate Diploma in UX Design",
+          "field": null,
+          "start_date": "2021",
+          "end_date": "2022"
+        },
+        {
+          "institution": "University of Copenhagen",
+          "degree": "BSc in Nursing",
+          "field": null,
+          "start_date": "2010",
+          "end_date": "2014"
+        }
+      ],
+      "certifications": [],
+      "languages": [
+        "Danish",
+        "English",
+        "Swedish"
+      ]
+    },
+    "raw_response": "{\n  \"name\": \"Emma Larsson\",\n  \"location\": \"Copenhagen, Denmark\",\n  \"email\": \"emma.larsson.ux@gmail.com\",\n  \"phone\": \"+45 33 55 01 27\",\n  \"linkedin\": \"linkedin.com/in/emmalarsson\",\n  \"website\": \"emmalarsson.design\",\n  \"about_me\": \"Registered nurse turned UX designer, drawing on years of frontline healthcare experience to design better patient-facing tools.\",\n  \"skills\": [\n    \"Figma\",\n    \"user research\",\n    \"usability testing\",\n    \"wireframing\",\n    \"healthcare UX\",\n    \"prototyping\"\n  ],\n  \"experience\": {\n    \"ux_designer\": {\n      \"company\": \"Nordisk Health Tech\",\n      \"position\": \"UX Designer\",\n      \"date\": \"2022 - present\"\n    },\n    \"registered_nurse\": {\n      \"company\": \"Rigshospitalet\",\n      \"position\": \"Registered Nurse\",\n      \"date\": \"2014 - 2021\"\n    }\n  },\n  \"education\": [\n    {\n      \"institution\": \"Designskolen Kolding\",\n      \"degree\": \"Graduate Diploma in UX Design\",\n      \"date\": \"2021 - 2022\"\n    },\n    {\n      \"institution\": \"University of Copenhagen\",\n      \"degree\": \"BSc in Nursing\",\n      \"date\": \"2010 - 2014\"\n    }\n  ],\n  \"tongues\": [\n    \"Danish\",\n    \"English\",\n    \"Swedish\"\n  ]\n}",
+    "parsed": {
+      "name": "Emma Larsson",
+      "location": "Copenhagen, Denmark",
+      "email": "emma.larsson.ux@gmail.com",
+      "phone": "+45 33 55 01 27",
+      "linkedin": "linkedin.com/in/emmalarsson",
+      "website": "emmalarsson.design",
+      "about_me": "Registered nurse turned UX designer, drawing on years of frontline healthcare experience to design better patient-facing tools.",
+      "skills": [
+        "Figma",
+        "user research",
+        "usability testing",
+        "wireframing",
+        "healthcare UX",
+        "prototyping"
+      ],
+      "experience": {
+        "ux_designer": {
+          "company": "Nordisk Health Tech",
+          "position": "UX Designer",
+          "date": "2022 - present"
+        },
+        "registered_nurse": {
+          "company": "Rigshospitalet",
+          "position": "Registered Nurse",
+          "date": "2014 - 2021"
+        }
+      },
+      "education": [
+        {
+          "institution": "Designskolen Kolding",
+          "degree": "Graduate Diploma in UX Design",
+          "date": "2021 - 2022"
+        },
+        {
+          "institution": "University of Copenhagen",
+          "degree": "BSc in Nursing",
+          "date": "2010 - 2014"
+        }
+      ],
+      "tongues": [
+        "Danish",
+        "English",
+        "Swedish"
+      ]
+    },
+    "error": null
+  },
+  {
+    "expected": {
+      "name": "Preethi Subramaniam",
+      "email": "preethi.subramaniam@gmail.com",
+      "phone": "+91 98400 77612",
+      "location": "Chennai, India",
+      "links": {
+        "linkedin": "linkedin.com/in/preethisub",
+        "github": "github.com/preethisub",
+        "portfolio": null
+      },
+      "current_title": "Data Engineer",
+      "skills": [
+        "Python",
+        "SQL",
+        "Apache Spark",
+        "dbt",
+        "Airflow",
+        "Snowflake",
+        "Kafka",
+        "BigQuery",
+        "Git",
+        "Docker"
+      ],
+      "experience": [
+        {
+          "company": "Coromandel Analytics",
+          "title": "Data Engineer",
+          "start_date": "2021-06",
+          "end_date": "present",
+          "description": "Build and maintain petabyte-scale pipelines ingesting clickstream data from twelve mobile apps into Snowflake. Modelled the entire consumption layer in dbt, creating over 180 tested and documented data models that cut ad hoc SQL requests to the data team by half."
+        },
+        {
+          "company": "Kaveri Data Services",
+          "title": "Junior Data Engineer",
+          "start_date": "2019-08",
+          "end_date": "2021-05",
+          "description": "Automated the daily ETL that moved client transaction records from on-premise Oracle into BigQuery, reducing overnight batch runtime from nine hours to under ninety minutes by rewriting the pipeline in Spark."
+        }
+      ],
+      "education": [
+        {
+          "institution": "IIT Madras",
+          "degree": "BTech in Computer Science",
+          "field": null,
+          "start_date": "2015",
+          "end_date": "2019"
+        }
+      ],
+      "certifications": [
+        "Google Professional Data Engineer"
+      ],
+      "languages": [
+        "Tamil",
+        "English",
+        "Hindi"
+      ]
+    },
+    "raw_response": "{\n  \"name\": \"Preethi Subramaniam\",\n  \"skills\": [\"Python\", \"SQL\", \"Apache Spark\", \"dbt\", \"Airflow\", \"Kafka\"],\n  \"email\": \"preethi.subramaniam@gmail.com\",\n  \"location\": \"Chennai, India\",\n  \"phone\": \"+91 98400 77612\",\n  \"education\": {\n    \"institution\": \"Kaveri Data Services\",\n    \"degree\": \"BTech in Computer Science\",\n    \"date\": {\n      \"start\": \"Aug 2019\",\n      \"end\": \"May 2021\"\n    }\n  },\n  \"certifications\": [],\n  \"languages\": {\n    \"language\": \"Tamil\",\n    \"english\": \"English\",\n    \"hindi\": \"Hindi\"\n  },\n  \"experience\": {\n    \"role\": \"Data Engineer\",\n    \"company\": \"Coromandel Analytics\",\n    \"date\": {\n      \"start\": \"Jun 2021\",\n      \"end\": \"present\"\n    },\n    \"description\": \"Build and maintain petabyte-scale pipelines ingesting clickstream data from twelve mobile apps into Snowflake. Modelled the entire consumption layer in dbt, creating over 180 tested and documented data models that cut ad hoc SQL requests to the data team by half.\"\n  },\n  \"projects\": [],\n  \"tools\": [],\n  \"tools_skills\": {\n    \"tools\": [\"Docker\", \"Git\", \"Snowflake\", \"Kafka\", \"BigQuery\", \"Airflow\", \"dbt\", \"Apache Spark\"],\n    \"skills\": [\"Python\", \"SQL\"]\n  }\n}",
+    "parsed": {
+      "name": "Preethi Subramaniam",
+      "skills": [
+        "Python",
+        "SQL",
+        "Apache Spark",
+        "dbt",
+        "Airflow",
+        "Kafka"
+      ],
+      "email": "preethi.subramaniam@gmail.com",
+      "location": "Chennai, India",
+      "phone": "+91 98400 77612",
+      "education": {
+        "institution": "Kaveri Data Services",
+        "degree": "BTech in Computer Science",
+        "date": {
+          "start": "Aug 2019",
+          "end": "May 2021"
+        }
+      },
+      "certifications": [],
+      "languages": {
+        "language": "Tamil",
+        "english": "English",
+        "hindi": "Hindi"
+      },
+      "experience": {
+        "role": "Data Engineer",
+        "company": "Coromandel Analytics",
+        "date": {
+          "start": "Jun 2021",
+          "end": "present"
+        },
+        "description": "Build and maintain petabyte-scale pipelines ingesting clickstream data from twelve mobile apps into Snowflake. Modelled the entire consumption layer in dbt, creating over 180 tested and documented data models that cut ad hoc SQL requests to the data team by half."
+      },
+      "projects": [],
+      "tools": [],
+      "tools_skills": {
+        "tools": [
+          "Docker",
+          "Git",
+          "Snowflake",
+          "Kafka",
+          "BigQuery",
+          "Airflow",
+          "dbt",
+          "Apache Spark"
+        ],
+        "skills": [
+          "Python",
+          "SQL"
+        ]
+      }
+    },
+    "error": null
+  },
+  {
+    "expected": {
+      "name": "Susan Delacroix",
+      "email": "susan.delacroix@gmail.com",
+      "phone": "(617) 555-0155",
+      "location": "Boston, MA",
+      "links": {
+        "linkedin": "linkedin.com/in/susandelacroix",
+        "github": null,
+        "portfolio": null
+      },
+      "current_title": "Controller",
+      "skills": [
+        "GAAP",
+        "financial reporting",
+        "month-end close",
+        "NetSuite",
+        "audit management",
+        "team leadership",
+        "forecasting"
+      ],
+      "experience": [
+        {
+          "company": "Beacon Manufacturing",
+          "title": "Controller",
+          "start_date": "2018",
+          "end_date": "present",
+          "description": "Oversee a team of six and own the monthly close and external audit process."
+        },
+        {
+          "company": "Harborview Foods",
+          "title": "Accounting Manager",
+          "start_date": "2012",
+          "end_date": "2016",
+          "description": "Managed accounts payable, receivable, and the general ledger for a $50M business."
+        },
+        {
+          "company": "Pinecrest LLC",
+          "title": "Senior Accountant",
+          "start_date": "2008",
+          "end_date": "2012",
+          "description": "Prepared financial statements and reconciled complex intercompany accounts."
+        }
+      ],
+      "education": [
+        {
+          "institution": "Boston College",
+          "degree": "BS in Accounting",
+          "field": null,
+          "start_date": "2004",
+          "end_date": "2008"
+        }
+      ],
+      "certifications": [
+        "Certified Public Accountant (CPA)"
+      ],
+      "languages": [
+        "English",
+        "French"
+      ]
+    },
+    "raw_response": "{\n  \"name\": \"Susan Delacroix\",\n  \"title\": \"Controller\",\n  \"location\": \"Boston, MA\",\n  \"email\": \"susan.delacroix@gmail.com\",\n  \"phone\": \"617-555-0155\",\n  \"linkedin\": \"linkedin.com/in/susandelacroix\",\n  \"skills\": [\n    \"GAAP\",\n    \"financial reporting\",\n    \"month-end close\",\n    \"NetSuite\",\n    \"audit management\",\n    \"team leadership\",\n    \"forecasting\"\n  ],\n  \"experience\": {\n    \"positions\": [\n      {\n        \"company\": \"Beacon Manufacturing\",\n        \"position\": \"Controller\",\n        \"date\": \"2018 - present\"\n      },\n      {\n        \"company\": \"Harborview Foods\",\n        \"position\": \"Accounting Manager\",\n        \"date\": \"2012 - 2016\"\n      },\n      {\n        \"company\": \"Pinecrest LLC\",\n        \"position\": \"Senior Accountant\",\n        \"date\": \"2008 - 2012\"\n      }\n    ]\n  },\n  \"education\": {\n    \"degrees\": [\n      {\n        \"institution\": \"Boston College\",\n        \"degree\": \"BS in Accounting\",\n        \"date\": \"2004 - 2008\"\n      }\n    ]\n  },\n  \"certifications\": [\n    \"Certified Public Accountant (CPA)\"\n  ],\n  \"languages\": [\n    \"English\",\n    \"French\"\n  ]\n}",
+    "parsed": {
+      "name": "Susan Delacroix",
+      "title": "Controller",
+      "location": "Boston, MA",
+      "email": "susan.delacroix@gmail.com",
+      "phone": "617-555-0155",
+      "linkedin": "linkedin.com/in/susandelacroix",
+      "skills": [
+        "GAAP",
+        "financial reporting",
+        "month-end close",
+        "NetSuite",
+        "audit management",
+        "team leadership",
+        "forecasting"
+      ],
+      "experience": {
+        "positions": [
+          {
+            "company": "Beacon Manufacturing",
+            "position": "Controller",
+            "date": "2018 - present"
+          },
+          {
+            "company": "Harborview Foods",
+            "position": "Accounting Manager",
+            "date": "2012 - 2016"
+          },
+          {
+            "company": "Pinecrest LLC",
+            "position": "Senior Accountant",
+            "date": "2008 - 2012"
+          }
+        ]
+      },
+      "education": {
+        "degrees": [
+          {
+            "institution": "Boston College",
+            "degree": "BS in Accounting",
+            "date": "2004 - 2008"
+          }
+        ]
+      },
+      "certifications": [
+        "Certified Public Accountant (CPA)"
+      ],
+      "languages": [
+        "English",
+        "French"
+      ]
+    },
+    "error": null
+  },
+  {
+    "expected": {
+      "name": "Arjun Ramachandran",
+      "email": "arjun.ramachandran.dev@gmail.com",
+      "phone": "+91 99887 61234",
+      "location": null,
+      "links": {
+        "linkedin": "linkedin.com/in/arjunramachandran",
+        "github": "github.com/arjunr-dev",
+        "portfolio": null
+      },
+      "current_title": "Senior Software Engineer",
+      "skills": [
+        "Java",
+        "Go",
+        "Python",
+        "Apache Kafka",
+        "Pub/Sub",
+        "PostgreSQL",
+        "Redis",
+        "Kubernetes",
+        "Helm",
+        "Terraform",
+        "GCP",
+        "Docker",
+        "gRPC",
+        "REST"
+      ],
+      "experience": [
+        {
+          "company": "Meridian Payments",
+          "title": "Senior Software Engineer",
+          "start_date": "2021-07",
+          "end_date": "present",
+          "description": "Designed and implemented the event-sourcing layer for a real-time payment ledger that now processes over two million transactions per day. Introduced a distributed tracing standard across six services using OpenTelemetry, cutting mean time to resolution for production incidents by roughly forty percent. Mentored three junior engineers and ran weekly design-review sessions."
+        },
+        {
+          "company": "Meridian Payments",
+          "title": "Software Engineer",
+          "start_date": "2019-01",
+          "end_date": "2021-06",
+          "description": "Owned the reconciliation service, rewriting a batch nightly job into a continuous streaming pipeline with Kafka Streams, eliminating a recurring six-hour data lag. Built the internal CLI tooling used by the entire backend team for local environment setup."
+        },
+        {
+          "company": "Brightfield Technology",
+          "title": "Associate Software Engineer",
+          "start_date": "2017-08",
+          "end_date": "2018-12",
+          "description": "Delivered REST APIs for a B2B invoicing platform in Java Spring Boot. Wrote integration tests that raised service coverage from under forty percent to over eighty percent."
+        }
+      ],
+      "education": [
+        {
+          "institution": "Birla Institute of Technology and Science, Pilani",
+          "degree": "B.E. in Computer Science",
+          "field": null,
+          "start_date": "2013",
+          "end_date": "2017"
+        }
+      ],
+      "certifications": [
+        "Google Cloud Professional Cloud Architect",
+        "Oracle Certified Professional, Java SE 11 Developer"
+      ],
+      "languages": [
+        "English",
+        "Tamil",
+        "Hindi"
+      ]
+    },
+    "raw_response": "{\n  \"name\": \"Arjun Ramachandran\",\n  \"email\": \"arjun.ramachandran.dev@gmail.com\",\n  \"phone\": \"+91 99887 61234\",\n  \"linkedin\": \"linkedin.com/in/arjunramachandran\",\n  \"github\": \"github.com/arjunr-dev\",\n  \"professional_summary\": \"Backend engineer with five years of experience designing and operating distributed services in Java and Go. Comfortable across the full delivery lifecycle from design documents to production on-call. Strong background in event-driven architectures and cloud infrastructure on GCP.\",\n  \"technical_skills\": [\n    \"Java\",\n    \"Go\",\n    \"Python\",\n    \"Apache Kafka\",\n    \"Pub/Sub\",\n    \"PostgreSQL\",\n    \"Redis\",\n    \"Kubernetes\",\n    \"Helm\",\n    \"Terraform\",\n    \"GCP\",\n    \"Docker\",\n    \"gRPC\",\n    \"REST\"\n  ],\n  \"professional_experience\": [\n    {\n      \"company\": \"Meridian Payments\",\n      \"position\": \"Senior Software Engineer\",\n      \"date_range\": \"Jul 2021 \u2013 Present\",\n      \"description\": \"Designed and implemented the event-sourcing layer for a real-time payment ledger that now processes over two million transactions per day. Introduced a distributed tracing standard across six services using OpenTelemetry, cutting mean time to resolution for production incidents by roughly forty percent. Mentored three junior engineers and ran weekly design-review sessions.\"\n    },\n    {\n      \"company\": \"Meridian Payments\",\n      \"position\": \"Software Engineer\",\n      \"date_range\": \"Jan 2019 \u2013 Jun 2021\",\n      \"description\": \"Owned the reconciliation service, rewriting a batch nightly job into a continuous streaming pipeline with Kafka Streams, eliminating a recurring six-hour data lag. Built the internal CLI tooling used by the entire backend team for local environment setup.\"\n    },\n    {\n      \"company\": \"Brightfield Technology\",\n      \"position\": \"Associate Software Engineer\",\n      \"date_range\": \"Aug 2017 \u2013 Dec 2018\",\n      \"description\": \"Delivered REST APIs for a B2B invoicing platform in Java Spring Boot. Wrote integration tests that raised service coverage from under forty percent to over eighty percent.\"\n    }\n  ],\n  \"education\": {\n    \"institution\": \"Birla Institute of Technology and Science, Pilani\",\n    \"degree\": \"B.E. in Computer Science\",\n    \"date_range\": \"2013 \u2013 2017\"\n  },\n  \"certifications\": [\n    \"Google Cloud Professional Cloud Architect\",\n    \"Oracle Certified Professional, Java SE 11 Developer\"\n  ],\n  \"languages\": [\n    \"English\",\n    \"Tamil\",\n    \"Hindi\"\n  ]\n}",
+    "parsed": {
+      "name": "Arjun Ramachandran",
+      "email": "arjun.ramachandran.dev@gmail.com",
+      "phone": "+91 99887 61234",
+      "linkedin": "linkedin.com/in/arjunramachandran",
+      "github": "github.com/arjunr-dev",
+      "professional_summary": "Backend engineer with five years of experience designing and operating distributed services in Java and Go. Comfortable across the full delivery lifecycle from design documents to production on-call. Strong background in event-driven architectures and cloud infrastructure on GCP.",
+      "technical_skills": [
+        "Java",
+        "Go",
+        "Python",
+        "Apache Kafka",
+        "Pub/Sub",
+        "PostgreSQL",
+        "Redis",
+        "Kubernetes",
+        "Helm",
+        "Terraform",
+        "GCP",
+        "Docker",
+        "gRPC",
+        "REST"
+      ],
+      "professional_experience": [
+        {
+          "company": "Meridian Payments",
+          "position": "Senior Software Engineer",
+          "date_range": "Jul 2021 \u2013 Present",
+          "description": "Designed and implemented the event-sourcing layer for a real-time payment ledger that now processes over two million transactions per day. Introduced a distributed tracing standard across six services using OpenTelemetry, cutting mean time to resolution for production incidents by roughly forty percent. Mentored three junior engineers and ran weekly design-review sessions."
+        },
+        {
+          "company": "Meridian Payments",
+          "position": "Software Engineer",
+          "date_range": "Jan 2019 \u2013 Jun 2021",
+          "description": "Owned the reconciliation service, rewriting a batch nightly job into a continuous streaming pipeline with Kafka Streams, eliminating a recurring six-hour data lag. Built the internal CLI tooling used by the entire backend team for local environment setup."
+        },
+        {
+          "company": "Brightfield Technology",
+          "position": "Associate Software Engineer",
+          "date_range": "Aug 2017 \u2013 Dec 2018",
+          "description": "Delivered REST APIs for a B2B invoicing platform in Java Spring Boot. Wrote integration tests that raised service coverage from under forty percent to over eighty percent."
+        }
+      ],
+      "education": {
+        "institution": "Birla Institute of Technology and Science, Pilani",
+        "degree": "B.E. in Computer Science",
+        "date_range": "2013 \u2013 2017"
+      },
+      "certifications": [
+        "Google Cloud Professional Cloud Architect",
+        "Oracle Certified Professional, Java SE 11 Developer"
+      ],
+      "languages": [
+        "English",
+        "Tamil",
+        "Hindi"
+      ]
+    },
+    "error": null
+  }
+]

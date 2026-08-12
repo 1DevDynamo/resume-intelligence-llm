@@ -1,0 +1,44 @@
+{
+  "baseline": {
+    "valid_json": "10/10",
+    "name": 1.0,
+    "email": 1.0,
+    "phone": 0.8,
+    "location": 1.0,
+    "current_title": 0.0,
+    "skills_overlap": 0.7
+  },
+  "finetuned": {
+    "valid_json": "10/10",
+    "name": 1.0,
+    "email": 1.0,
+    "phone": 1.0,
+    "location": 1.0,
+    "current_title": 0.8,
+    "skills_overlap": 0.95
+  },
+  "train_loss": [
+    0.21742,
+    0.047816,
+    0.023438
+  ],
+  "val_loss": [
+    0.134912,
+    0.055984,
+    0.045386
+  ],
+  "config": {
+    "model": "Qwen/Qwen3-1.7B",
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "lr": 0.0002,
+    "epochs": 3,
+    "effective_batch": 8,
+    "seed": 42,
+    "trainable_pct": 1.003,
+    "n_train": 52,
+    "n_val": 6,
+    "n_test": 10
+  }
+}
